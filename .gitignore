@@ -64,3 +64,6 @@ debian/reproducible-experiment-platform
 debian/files
 *.substvars
 *.debhelper.log
+
+# Jupyter runtime working directory (created by .cursor/run_jupyter.sh)
+notebooks/
