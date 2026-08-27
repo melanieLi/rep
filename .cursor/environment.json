@@ -1,0 +1,11 @@
+{
+  "name": "REP (Reproducible Experiment Platform)",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "jupyter",
+      "command": "bash .cursor/run_jupyter.sh"
+    }
+  ],
+  "ports": [8888]
+}
